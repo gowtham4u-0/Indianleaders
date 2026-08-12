@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Achievers of India — The Legacy Universe</title>
+<meta name="description" content="An interactive 3D encyclopedia of Indian and Tamil achievers: legacy timelines, historical phases and one-minute cinematic biographies, in English and Tamil.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23ff9933'/><circle cx='16' cy='16' r='9' fill='%23fff'/><circle cx='16' cy='16' r='4' fill='%2312b76a'/></svg>">
+</head>
+<body>
+
+<div id="loader"><div><div class="lg"></div><p>Achievers of India</p></div></div>
+
+<canvas id="space"></canvas>
+<div id="vignette"></div>
+<div id="weave"></div>
+
+<!-- top bar -->
+<header id="bar">
+  <div class="brand" id="brand">
+    <div class="flagdot"></div>
+    <h1>ACHIEVERS <span>OF INDIA</span></h1>
+  </div>
+  <button class="navbtn hidesm" id="navHome" data-view="home">Home</button>
+  <button class="navbtn hidesm" id="navUni" data-view="universe">Universe</button>
+  <div class="sp"></div>
+  <div id="searchwrap">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="search" type="text" placeholder="Search achievers…" autocomplete="off" spellcheck="false">
+    <div id="sugg"></div>
+  </div>
+  <div class="langsw">
+    <button data-lang="ta">தமிழ்</button>
+    <button data-lang="en" class="on">English</button>
+  </div>
+</header>
+
+<!-- HOME -->
+<section class="view on" id="home">
+  <div id="mapwrap"><canvas id="mapc"></canvas></div>
+  <div id="hometext">
+    <div class="kicker" id="kicker">The Legacy Universe</div>
+    <h2><span id="t1">INDIA'S</span><em id="t2">ACHIEVERS</em></h2>
+    <p class="lede" id="lede">Discover the people who changed India — and what humanity believed was possible.</p>
+  </div>
+  <button id="enter">Enter the Legacy</button>
+  <div id="quickcats"></div>
+  <div id="statebadge"></div>
+</section>
+
+<!-- UNIVERSE -->
+<section class="view" id="universe">
+  <div id="uhead">
+    <h3 id="uh">The Achievement Universe</h3>
+    <p id="us">Drag to rotate · Tap a card to enter a life</p>
+  </div>
+  <div id="cats"></div>
+  <div id="stage3d"><div id="ring"></div></div>
+  <div id="uhint"></div>
+</section>
+
+<!-- PROFILE -->
+<section class="view" id="profile"><div class="pwrap" id="pwrap"></div></section>
+
+<!-- ONE MINUTE -->
+<section class="view" id="minute">
+  <canvas id="mcanvas"></canvas>
+  <div id="mbar"><div id="mfill"></div></div>
+  <div id="mname"></div>
+  <button id="mclose">Close</button>
+  <div id="mtext"><p></p></div>
+  <div id="mdots"></div>
+</section>
+
+<!-- HISTORICAL PHASE -->
+<section class="view" id="phase">
+  <div class="sepia"></div><div class="grain"></div>
+  <button id="phclose">Close</button>
+  <div class="phwrap" id="phwrap"></div>
+</section>
+
+<button class="backbtn" id="backbtn">&larr; Back</button>
+
+<script src="assets/india-states.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/scenes.js"></script>
+<script src="assets/app.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a2a0c6392d7a398f',t:'MTc4NjU1MTI3OQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
